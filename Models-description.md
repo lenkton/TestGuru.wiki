@@ -34,4 +34,6 @@ Tests [0..n] - [1..1] Category
 Test [1..1] - [0..n] Questions  
 Question [1..1] - [0..n] Answers  
 Tests [0..n] - [0..n] Users (taking test)  
-Tests [0..n] - [1..1] User (author)  
+Tests [0..n] - [1..1] User (author) 
+
+![Entity relations diagram](./'TestGuru Schema.png')
