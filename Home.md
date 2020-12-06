@@ -1,3 +1,3 @@
 Welcome to the TestGuru wiki!
 
-[Models](https://github.com/lenkton/TestGuru/wiki/Models-description)
+[Models of the service](https://github.com/lenkton/TestGuru/wiki/Models-description)
